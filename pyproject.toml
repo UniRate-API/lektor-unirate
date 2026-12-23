@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lektor-unirate"
+version = "0.1.0"
+description = "Lektor plugin that converts prices between currencies at build time with the UniRate API"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "UniRate API", email = "rob@unirateapi.com" }]
+requires-python = ">=3.8"
+dependencies = []
+keywords = ["lektor", "lektor-plugin", "currency", "exchange-rates", "unirate"]
+classifiers = [
+  "Framework :: Lektor",
+  "Environment :: Plugins",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial",
+]
+
+[project.urls]
+Homepage = "https://unirateapi.com"
+Source = "https://github.com/UniRate-API/lektor-unirate"
+Issues = "https://github.com/UniRate-API/lektor-unirate/issues"
+
+[project.entry-points."lektor.plugins"]
+unirate = "lektor_unirate:UniRatePlugin"
+
+[tool.setuptools]
+packages = ["lektor_unirate"]
